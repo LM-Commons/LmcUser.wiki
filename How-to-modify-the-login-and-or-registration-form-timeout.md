@@ -70,8 +70,8 @@ The Javascript timer timeout value may be set via the lmc_user config by setting
 ```php
 <?php
 $timeout = $this->getServiceLocator()->get('lmcuser_module_options')->getLoginFormTimeout();
-return new ViewModel(array(
+return new ViewModel([
      // ...
     'loginFormTimeout' => $timeout,
-));
+]);
 ```
