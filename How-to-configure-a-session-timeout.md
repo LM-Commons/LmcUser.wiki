@@ -5,7 +5,7 @@ Automatically terminate a user's session after a specific period of inactivity.
 
 1. Add [session factories and configuration](https://docs.laminas.dev/laminas-session/config/) to your application via a module config or `config/autoload` file:
 
-    ```
+    ```php
     return [
         'service_manager' => [
             'factories' => [
@@ -29,7 +29,7 @@ Automatically terminate a user's session after a specific period of inactivity.
 
 2. In `Application\Module::onBootstrap`, pull an instance of the SessionManager.  This will inject the properly-configured SessionManager instance as the default for all new session containers. 
 
-    ```
+    ```php
     public function onBootstrap(MvcEvent $e)
     {
         $manager = $e->getApplication()->getServiceManager()->get('Laminas\Session\ManagerInterface');
