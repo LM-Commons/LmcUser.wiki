@@ -16,7 +16,7 @@ public function onBootstrap( MVCEvent $e )
 
     // ...
  
-    $lmcServiceEvents = $e->getApplication()->getServiceManager()->get('zfcuser_user_service')->getEventManager();
+    $lmcServiceEvents = $e->getApplication()->getServiceManager()->get('lmcuser_user_service')->getEventManager();
 
     // To validate new field
     $em->attach('LmcUser\Form\RegisterFilter','init', function($e) {
